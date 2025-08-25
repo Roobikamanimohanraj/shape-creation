@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Shapes</title>
+    <style>
+      .triangle {
+        width: 0;
+        height: 0;
+        border-left: 50px solid transparent;
+        border-right: 50px solid transparent;
+        border-bottom: 100px solid red;
+        margin: 20px;
+        display: inline-block;
+      }
+      .circle {
+        width: 100px;
+        height: 100px;
+        background: blue;
+        border-radius: 50%;
+        margin: 20px;
+        display: inline-block;
+      }
+      .hexgon {
+        width: 100px;
+        height: 55px;
+        background: green;
+        position: relative;
+        margin: 20px;
+        display: inline-block;
+      }
+      .hexgon::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        margin: auto;
+        width: 0;
+        border-left: 50px solid transparent;
+        border-right: 50px solid transparent;
+        border-bottom: 25px solid green;
+        top: -25px;
+      }
+      .hexgon::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        margin: auto;
+        width: 0;
+        border-left: 50px solid transparent;
+        border-right: 50px solid transparent;
+        border-top: 25px solid green;
+        bottom: -25px;
+      }
+      .parallelogram {
+        width: 120px;
+        height: 60px;
+        background: orange;
+        transform: skew(20deg);
+        margin: 20px;
+        display: inline-block;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="triangle"></div>
+    <div class="circle"></div>
+    <div class="hexgon"></div>
+    <div class="parallelogram"></div>
+  </body>
+</html>
